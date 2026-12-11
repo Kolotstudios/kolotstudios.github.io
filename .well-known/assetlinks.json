@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.kolotstudios.bananarobrun",
+        "sha256_cert_fingerprints": ["82:7A:5E:7B:B6:D3:99:5A:A2:48:A2:08:C0:B1:A1:4A:BB:7C:2F:33:0C:81:6D:A7:CE:23:89:78:6C:2A:BA:39"]
+      }
+    }]
